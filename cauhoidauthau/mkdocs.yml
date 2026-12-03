@@ -1,0 +1,12 @@
+site_name: My Docs
+site_name: Hệ thống ôn luyện thi nghiệp vụ đấu thầu
+theme:
+  name: material
+  language: vi
+plugins:
+  - mkdocs_quiz:
+     language: vi
+     custom_translations:
+       vi: vi.po
+nav:
+  - Bộ câu hỏi: index.md
